@@ -13,33 +13,6 @@
 </div>
 
 ---
-
-## Start here
-
-Pick the row that matches what you are looking for.
-
-| If you are a... | You probably want to see | Jump to |
-|---|---|---|
-| **HR recruiter** | Role fit, education, certifications, contact | [Snapshot](#snapshot) · [Education](#education) · [Certifications](#certifications) |
-| **Hiring or professional manager** | Real work experience, delivered projects, measurable results | [Experience](#experience) · [Projects](#projects) |
-| **Senior data analyst** | Data cleaning, SQL, EDA, Power BI and data-quality checking | [Skills and evidence](#skills-and-evidence) · [Amazon Delivery Analytics](#5-amazon-delivery-analytics) · [Experience](#experience) |
-| **Senior data scientist** | Model selection, metrics, baselines, deployment choices | [Churn platform](#1-churn--retention-platform) · [ReviewRadar](#2-reviewradar) · [Smart Outcome Predictor](#3-smart-outcome-predictor) |
-
----
-
-## Snapshot
-
-| | |
-|---|---|
-| **Target role** | Entry-level Data Scientist |
-| **Education** | Integrated M.Sc. in Information Technology, GTU University (2023 to 2028, pursuing), **CGPA 8.90** |
-| **Experience** | Data Science Intern + QA, Feb to Aug 2026: reviewed **~1,100 student projects** |
-| **Strongest result** | Churn platform: **83.8% ROC-AUC**, **100,000 customers scored in ~30 seconds** |
-| **Core stack** | Python · SQL · Pandas · Scikit-learn · Power BI |
-| **Currently learning** | LLMs, RAG and AI agents |
-
-<div align="center">
-
 ![Python](https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-1E3A8A?style=flat-square&logo=pandas&logoColor=white)
